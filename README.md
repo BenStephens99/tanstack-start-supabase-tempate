@@ -7,13 +7,9 @@ A TanStack Start template with Tanstack Query, Mantine UI and Supabase for Authe
 - [Mantine UI Docs](https://mantine.dev/)
 - [Supabase Documentation](https://supabase.com/docs)
 
-## Start a new project based on this example
-
-To start a new project based on this example, run:
-
 ## Setup
 
-This example requires Supabase configuration. The `.env` file contains the necessary environment variables:
+This example requires Supabase configuration. Create an `.env` with the necessary environment variables:
 
 ```env
 VITE_SUPABASE_URL=your-project-url
@@ -31,8 +27,8 @@ You'll need to:
 From your terminal:
 
 ```sh
-pnpm install
-pnpm dev
+npm install
+npm dev
 ```
 
 This starts your app in development mode, rebuilding assets on file changes.
@@ -42,5 +38,5 @@ This starts your app in development mode, rebuilding assets on file changes.
 To build the app for production:
 
 ```sh
-pnpm build
+npm build
 ```
