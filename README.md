@@ -12,8 +12,8 @@ A TanStack Start template with Tanstack Query, Mantine UI and Supabase for Authe
 This example requires Supabase configuration. Create an `.env` with the necessary environment variables:
 
 ```env
-VITE_SUPABASE_URL=your-project-url
-VITE_SUPABASE_ANON_KEY=your-anon-key
+SUPABASE_URL=your-project-url
+SUPABASE_ANON_KEY=your-anon-key
 ```
 
 You'll need to:
